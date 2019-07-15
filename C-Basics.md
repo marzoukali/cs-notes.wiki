@@ -10,3 +10,6 @@
 
 # Important links:
 * https://github.com/rby90/Project-Based-Tutorials-in-C
+
+# Well designed projects:
+* https://github.com/microsoft/lagscope
