@@ -12,6 +12,47 @@
 
 # Structures:
 * A structure is a user-defined data type in C/C++. A structure creates a data type that can be used to group items of possibly different types into a single type.
+* Note: In C++, the struct keyword is optional before in declaration of a variable. In C, it is mandatory.
+* What is designated Initialization in C99.
+* Struct array:
+```
+struct Point 
+{ 
+   int x, y; 
+}; 
+  
+int main() 
+{ 
+   // Create an array of structures 
+   struct Point arr[10]; 
+  
+   // Access array members 
+   arr[0].x = 10; 
+   arr[0].y = 20; 
+  
+   printf("%d %d", arr[0].x, arr[0].y); 
+   return 0; 
+} 
+```
+* Struct Pointer:
+```
+struct Point 
+{ 
+   int x, y; 
+}; 
+  
+int main() 
+{ 
+   struct Point p1 = {1, 2}; 
+  
+   // p2 is a pointer to structure p1 
+   struct Point *p2 = &p1; 
+  
+   // Accessing structure members using structure pointer 
+   printf("%d %d", p2->x, p2->y); 
+   return 0; 
+}
+```
 
 * [code](https://github.com/marzoukali/algorithms/blob/dev/C/Algorithms.C/main.c).
 
