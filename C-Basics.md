@@ -1,3 +1,10 @@
+# General Notes:
+* Todo: How to use CMake and makefile to build the project.
+*  switch to C99 mode in CodeBlocks:
+   To switch to C99 mode in CodeBlocks, follow the next steps:
+      1. Click Project/Build options, then in tab Compiler Settings choose subtab Other options, and place -std=c99 in the text area, and click Ok.
+      2. This will turn C99 mode on for your Compiler.
+
 # Arrays:
 ## One-dimensional:
 
