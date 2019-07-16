@@ -8,7 +8,7 @@
 # Arrays:
 ## One-dimensional:
 
-* code: [One-dimensional Arrays](https://github.com/marzoukali/algorithms/blob/dev/C/Algorithms.C/main.c).
+* code: [One-dimensional Arrays](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/arrays_basics.c).
 
 # Structures:
 * A structure is a user-defined data type in C/C++. A structure creates a data type that can be used to group items of possibly different types into a single type.
