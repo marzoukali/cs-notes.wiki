@@ -7,14 +7,15 @@
 
 # Arrays:
 ## One-dimensional:
-
-* code: [One-dimensional Arrays](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/arrays_basics.c).
+### Code: [One-dimensional Arrays](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/arrays_basics.c).
 
 # Structures:
+## Notes:
 * A structure is a user-defined data type in C/C++. A structure creates a data type that can be used to group items of possibly different types into a single type.
 * Note: In C++, the struct keyword is optional before in declaration of a variable. In C, it is mandatory.
 * What is designated Initialization in C99?
-* Struct array:
+
+## Struct array:
 ```
 struct Point 
 { 
@@ -34,7 +35,9 @@ int main()
    return 0; 
 } 
 ```
-* Struct Pointer:
+
+## Struct Pointer:
+
 ```
 struct Point 
 { 
@@ -55,21 +58,21 @@ int main()
 }
 ```
 
-* [code](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/structures-basics.c).
+## [code](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/structures-basics.c).
 
 # Pointers:
 
-* What is a pointer?
+## What is a pointer?
 
    A pointer is a variable whose value is the address of another variable, i.e., direct address of the memory location.
 
-* Why we are using pointers:
+## Why we are using pointers:
   1. Cary another location address even if it's in a stack or heap.
   2. Accessing Heap.
   3. Accessing Hard disk (File Type pointer).
   4. Parameter passing.
 
- * A simple declaration and usage:
+## A simple declaration and usage:
 
 ```
 #include <stdio.h>
@@ -100,7 +103,7 @@ Address of var variable: bffd8b3c
 Address stored in ip variable: bffd8b3c
 Value of *ip variable: 20
 ```
-* NULL Pointers:
+## NULL Pointers:
 
  It is always a good practice to assign a NULL value to a pointer variable in case you do not have an exact address to be assigned.
 
@@ -124,7 +127,7 @@ Output:
 The value of ptr is 0
 ```
 
-* Allocating space in heap using malloc:
+## Allocating space in heap using malloc:
 
  The function malloc is used to allocate a certain amount of memory during the execution of a program. The malloc function will request a block of memory from the heap. If the request is granted, the operating system will reserve the requested amount of memory.
 
@@ -153,7 +156,7 @@ When the amount of memory is not needed anymore, you must return it to the opera
 		return 0;
 	}
 ```
-* Note: In C++ It's easy to just allocate space in heap using new keyword like that:
+### Note: In C++ It's easy to just allocate space in heap using new keyword like that:
 ```
 int *p;
 p = new int[5];
@@ -166,6 +169,21 @@ int *p;
 p = (int *)malloc(5*sizeof(int));
 ```
 
+### Allocating a struct to the heap:
+
+```
+    struct Point{int x; int y;};
+
+int main()
+{
+     struct Point *p;
+     p = (struct Point *)malloc(sizeof(struct Point));
+     p->x = 1;
+     free(p);
+     return 0;
+}
+
+```
 
 
 
