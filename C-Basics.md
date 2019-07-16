@@ -49,7 +49,8 @@ int main()
    struct Point *p2 = &p1; 
   
    // Accessing structure members using structure pointer 
-   printf("%d %d", p2->x, p2->y); 
+   printf("%d %d", p2->x, p2->y);
+   // We can access the members this way too: (*p2).x but the above is much handy.
    return 0; 
 }
 ```
