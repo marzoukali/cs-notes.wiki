@@ -54,7 +54,7 @@ int main()
 }
 ```
 
-* [code](https://github.com/marzoukali/algorithms/blob/dev/C/Algorithms.C/main.c).
+* [code](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/structures-basics.c).
 
 # Important links:
 * https://github.com/rby90/Project-Based-Tutorials-in-C
