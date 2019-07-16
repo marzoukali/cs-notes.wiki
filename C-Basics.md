@@ -56,6 +56,119 @@ int main()
 
 * [code](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/structures-basics.c).
 
+# Pointers:
+
+* What is a pointer?
+
+   A pointer is a variable whose value is the address of another variable, i.e., direct address of the memory location.
+
+* Why we are using pointers:
+  1. Cary another location address even if it's in a stack or heap.
+  2. Accessing Heap.
+  3. Accessing Hard disk (File Type pointer).
+  4. Parameter passing.
+
+ * A simple declaration and usage:
+
+```
+#include <stdio.h>
+
+int main () {
+
+   int  var = 20;   /* actual variable declaration */
+   int  *ip;        /* pointer variable declaration */
+
+   ip = &var;  /* store address of var in pointer variable*/
+
+   printf("Address of var variable: %x\n", &var  );
+
+   /* address stored in pointer variable */
+   printf("Address stored in ip variable: %x\n", ip );
+
+   /* access the value using the pointer */
+   printf("Value of *ip variable: %d\n", *ip );
+
+   return 0;
+}
+```
+
+Output:
+
+```
+Address of var variable: bffd8b3c
+Address stored in ip variable: bffd8b3c
+Value of *ip variable: 20
+```
+* NULL Pointers:
+
+ It is always a good practice to assign a NULL value to a pointer variable in case you do not have an exact address to be assigned.
+
+```
+#include <stdio.h>
+
+int main () {
+
+   int  *ptr = NULL;
+
+   printf("The value of ptr is : %x\n", ptr  );
+ 
+   return 0;
+}
+
+```
+
+Output:
+
+```
+The value of ptr is 0
+```
+
+* Allocating space in heap using malloc:
+
+ The function malloc is used to allocate a certain amount of memory during the execution of a program. The malloc function will request a block of memory from the heap. If the request is granted, the operating system will reserve the requested amount of memory.
+
+When the amount of memory is not needed anymore, you must return it to the operating system by calling the function free.
+
+```
+#include<stdio.h>
+
+	int main()
+	{
+		int *ptr_one;
+
+		ptr_one = (int *)malloc(sizeof(int));
+
+		if (ptr_one == 0)
+		{
+			printf("ERROR: Out of memory\n");
+			return 1;
+		}
+
+		*ptr_one = 25;
+		printf("%d\n", *ptr_one);
+
+		free(ptr_one);
+
+		return 0;
+	}
+```
+* Note: In C++ It's easy to just allocate space in heap using new keyword like that:
+```
+int *p;
+p = new int[5];
+```
+
+And this is similar to the below in C:
+
+```
+int *p;
+p = (int *)malloc(5*sizeof(int));
+```
+
+
+
+
+
 # Important links:
 * https://github.com/rby90/Project-Based-Tutorials-in-C
 
