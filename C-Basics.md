@@ -185,6 +185,11 @@ int main()
 
 ```
 
+# Functions:
+* call by value.
+* call by pointer (extra memory) example
+* call by ref (no extra memory as it's an alias) (C++ only) example
+* arrays with malloc or static arrays in c stack and heap. arrays with new always at the heap
 
 
 
