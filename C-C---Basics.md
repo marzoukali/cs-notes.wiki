@@ -310,6 +310,58 @@ print_array(arr, 5);
 free(arr);
 ```
 
+## Passing structs to func:
+### Notes:
+* struct is a value type which will be passed by value but of course we can pass it by ref or address.
+* If we have a struct that contains a ref type like an array, so this array will be copied as a what's happening exactly in the value types and changing in it will not change the passed array.
+
+
+# References in C++:
+## What is references in C++?
+A reference variable is an alias, that is, another name for an already existing variable. Once a reference is initialized with a variable, either the variable name or the reference name may be used to refer to the variable.
+
+## References Vs. Pointers:
+References are often confused with pointers but three major differences between references and pointers are −
+* You cannot have NULL references. You must always be able to assume that a reference is connected to a legitimate piece of storage.
+* Once a reference is initialized to an object, it cannot be changed to refer to another object. Pointers can be pointed to another object at any time.
+* A reference must be initialized when it is created. Pointers can be initialized at any time.
+
+## Example:
+
+```
+#include <iostream>
+ 
+using namespace std;
+ 
+int main () {
+   // declare simple variables
+   int    i;
+   double d;
+ 
+   // declare reference variables
+   int&    r = i;
+   double& s = d;
+   
+   i = 5;
+   cout << "Value of i : " << i << endl;
+   cout << "Value of i reference : " << r  << endl;
+ 
+   d = 11.7;
+   cout << "Value of d : " << d << endl;
+   cout << "Value of d reference : " << s  << endl;
+   
+   return 0;
+}
+```
+Output:
+```
+Value of i : 5
+Value of i reference : 5
+Value of d : 11.7
+Value of d reference : 11.7
+```
+
+
 
 # Important links:
 * https://github.com/rby90/Project-Based-Tutorials-in-C
