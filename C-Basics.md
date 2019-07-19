@@ -186,10 +186,61 @@ int main()
 ```
 
 # Functions:
-* call by value.
-* call by pointer (extra memory) example
-* call by ref (no extra memory as it's an alias) (C++ only) example
-* arrays with malloc or static arrays in c stack and heap. arrays with new always at the heap
+* call by value:
+```
+void swap1(int a, int b) {
+    int temp = a;
+    a = b;
+    b = temp;
+    assert(a == 17);
+    assert(b == 42);
+    // they're swapped!
+}
+
+int x = 42;
+int y = 17;
+swap1(x, y);
+assert(x == 42);
+assert(y == 17);
+// no, they're not swapped!
+```
+* call by pointer (extra memory):
+```
+void swap2(int* a, int* b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+    assert(*a == 17);
+    assert(*b == 42);
+    // they're swapped!
+}
+
+int x = 42;
+int y = 17;
+swap2(&x, &y); // give the function pointers to our variables
+assert(x == 17);
+assert(y == 42);
+// yes, they're swapped!
+```
+
+For swapping something like char* which is the first pointer to a string in c we need to swap the addresses:
+
+```
+void swapStrings(char** a, char** b){
+    char *temp = *a;
+    *a = *b;
+    *b = temp;
+    assert(strcmp(*a, "world") == 0);
+    assert(strcmp(*b, "Hello") == 0);
+}
+
+char* x = "Hello";
+char* y = "world";
+swapStrings(&x, &y);
+assert(strcmp(x, "world") == 0);
+assert(strcmp(y, "Hello") == 0);
+``` 
+* call by ref (no extra memory as it's an alias) (C++ only). 
 
 
 
