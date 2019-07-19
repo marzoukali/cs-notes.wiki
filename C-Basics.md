@@ -214,7 +214,8 @@ int main()
 ```
 
 # Functions:
-* call by value:
+
+## Call by value:
 ```
 void swap1(int a, int b) {
     int temp = a;
@@ -232,7 +233,8 @@ assert(x == 42);
 assert(y == 17);
 // no, they're not swapped!
 ```
-* call by pointer (extra memory):
+## Call by pointer (extra memory):
+
 ```
 void swap2(int* a, int* b) {
     int temp = *a;
@@ -268,8 +270,45 @@ swapStrings(&x, &y);
 assert(strcmp(x, "world") == 0);
 assert(strcmp(y, "Hello") == 0);
 ``` 
-* call by ref (no extra memory as it's an alias) (C++ only). 
+## Call by ref (no extra memory as it's an alias) (C++ only). 
 
+## Passing Arrays to funcs:
+### Notes:
+* Passing array is always passing the address.
+* working with arrays in c can be dynamic like int * or static like int arr[]
+* Examples:
+
+```
+
+void print_array(int *arr, int length)
+{
+    int i;
+    for(i=0; i<length; ++i)
+    {
+        printf("%d ", arr[i]);
+    }
+}
+
+int* Generate_array(int length)
+{
+    int *arr = (int *)malloc(length*sizeof(int));
+
+    int i;
+    for(i=0; i<length; ++i)
+    {
+        arr[i] = i*2;
+    }
+    return (arr);
+}
+
+```
+And the usage:
+
+```
+int* arr = Generate_array(5);
+print_array(arr, 5);
+free(arr);
+```
 
 
 # Important links:
