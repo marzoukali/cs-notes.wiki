@@ -8,6 +8,34 @@
 # Arrays:
 ## One-dimensional:
 ### Code: [One-dimensional Arrays](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/arrays_basics.c).
+### Notes:
+* We can define dynamic arrays with malloc or static arrays with new keyword in c.
+* A very descriptive example to shows exactly where the arrays stored in memory (C++):
+
+```
+// C++ code -- non-vector parts are also true for C
+ 
+int arr1[100000]; // BSS
+vector<int> arr2; // HEAP
+ 
+struct DumbStruct {
+    int someArr[10000];
+};
+ 
+int main () {
+    int arr3[100000]; // STACK
+    vector<int> arr4; // HEAP
+    int* arr5 = new int[100000]; // HEAP
+    int* arr6 = (int*) malloc(100000 * sizeof(int)); // HEAP
+    static int arr7[100000]; // BSS
+    DumbStruct struct; // STACK
+    DumbStruct* struct2 = new DumbStruct(); // HEAP
+    vector<DumbStruct> structarr; // HEAP
+    int n;
+    scanf("%d", &n);
+    int arr8[n]; // STACK (assuming C99 -- this does not compile in C++)
+}
+```
 
 # Structures:
 ## Notes:
