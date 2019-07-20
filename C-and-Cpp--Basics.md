@@ -5,6 +5,9 @@
       1. Click Project/Build options, then in tab Compiler Settings choose subtab Other options, and place -std=c99 in the text area, and click Ok.
       2. This will turn C99 mode on for your Compiler.
 
+# Recommended C Style and Coding Standards:
+* Link: https://www.doc.ic.ac.uk/lab/cplus/cstyle.html#N103FD
+
 # Arrays:
 ## One-dimensional:
 ### Code: [One-dimensional Arrays](https://github.com/marzoukali/cs-notes/blob/dev/C/src/basics-c/arrays_basics.c).
