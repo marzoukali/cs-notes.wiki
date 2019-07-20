@@ -30,6 +30,7 @@ function firstTen(arr) {
 Printing the first 10 items in an array O(1).
 
 * For log times and nlogn, we should carefully analysis to check patterns like in binary search, merge, quick or heap sort.
+* The idea is that an algorithm is O(log n) if instead of scrolling through a structure 1 by 1, you divide the structure in half over and over again and do a constant number of operations for each split. Search algorithms where the answer space keeps getting split are O(log n). An example of this is binary search, where you keep splitting an ordered array in half over and over again until you find the number. Note: You don't necessarily need to be splitting in even halves.
 
 * Example of O(n) Vs O(logn):
 
