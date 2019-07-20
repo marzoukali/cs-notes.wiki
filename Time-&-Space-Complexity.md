@@ -1,51 +1,50 @@
+# Some notes:
+## Time complexity notes:
+* We always in computer science assuming that log of base 2 while in math the default is base 10.
+* log 16 = 4 means that it takes from us 4 steps to reach from 0 to 16.
+* When we halving our problem like in divide and conquer problems, so we are going by log n.
+* O(N log N) means we do log n for each n element we have like in the merge and quicksort.
+* Recursive and backtrack problems are always with time complexity O(2^n).
+* When calculating things like permutations we always going with O(n!).
+
+## Space complexity notes:
+* Always recursion takes O(n) space.
+
+## Improvements:
+* It's trade-offs so increasing the space will affect the decrease the time and vice versa.
 
 ## Examples:
 
-* O(n):
+* linear time:
 
 ```
-#include <iostream>
-using namespace std;
-int main(){
-  int n = 10;  // O(1)
-  int sum = 0;  // O(1)
-  for (int i=0; i<n; i++)
-    sum+=2;  // O(n)
-  cout << sum;  // O(1)
-  return 0;
+function firstTen(arr) {
+	let i = 0;
+	while(i < 10 && i < arr.length) {
+		console.log(arr[10]);
+		i++;
+	}
+}
+```
+
+Printing the first 10 items in an array O(1).
+
+* For log times and nlogn, we should carefully analysis to check patterns like in binary search, merge, quick or heap sort.
+
+* Example of O(n) Vs O(logn):
+
+```
+// O(n)
+function fxn($n) {
+    for ($i = 0; $i <= $n; $i++)
+        echo $i;
 }
 ```
 
 ```
-int main() {
-  int n = 10;    
-  int sum = 0;   
-  float pie = 3.14;  
-  int var = 1;
-
-  while (var < n){      // O(log n)
-    cout << pie << endl; // O(log n)
-    for (int j=0; j<var; j++)  // 2n
-      sum+=1;    //  (2n-1)
-    var*=2;  // O(log n)
-  }
-  cout<<sum; 
+// O(logn)
+function fxn($n) {
+    for ($i = 1; $i <= $n; $i *= 2)
+        echo $i;
 }
 ```
-
-* O(nm):
-
-```
-int main(){
-  int n = 5;   //O(1)
-  int m = 7;   //O(1)
-  int sum = 0;  //O(1)
-  for (int i = 0; i<n; i++){  //O(n)
-    for (int j = 0; j<m; j++)   //O(n^2)
-      sum+=1;    //O(n^2)
-  }
-  cout<<sum;    //O(1)
-  return 0;
-}
-```
-* O(n) Vs. O(logn): https://stackoverflow.com/questions/10039098/why-is-this-function-loop-olog-n-and-not-on
