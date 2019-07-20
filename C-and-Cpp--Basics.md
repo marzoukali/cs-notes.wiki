@@ -213,6 +213,11 @@ int main()
 
 ```
 
+## delete operator vs free(..) function in heap deallocations:
+* free(..) is a c function that can be used with c++ too but delete is a C++ operator.
+* delete free the allocated memory and calls the destructor. But free() de-allocate memory but does not call the destructor.
+* delete is faster than free() because an operator is always faster than a function.
+
 # Functions:
 
 ## Call by value:
