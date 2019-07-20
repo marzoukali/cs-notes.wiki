@@ -51,4 +51,6 @@ function fxn($n) {
 ```
 
 * Cheatsheet:
-![](https://user-images.githubusercontent.com/16062302/61583321-833a6b80-ab2e-11e9-80e9-6e635fb9c9f6.png)
+![](https://user-images.githubusercontent.com/16062302/61583338-d3b1c900-ab2e-11e9-84f5-78305b2cb45c.png)
+![](https://user-images.githubusercontent.com/16062302/61583346-f17f2e00-ab2e-11e9-8ce0-f967faa1cfb8.png)
+![](https://user-images.githubusercontent.com/16062302/61583370-196e9180-ab2f-11e9-896b-6b64b800ed60.png)
