@@ -13,7 +13,7 @@
 
    1- Physical Data Structures (Arrays, Matrices, Linked Lists).
  
-   2- Dynamic Data Structures (Stack, Queue, Tree, Graph, Hash Table).
+   2- Dynamic Data Structures ([Linear: Stack, Queue], [Non-linear: Tree, Graph],[Tabular: Hash Table]).
 
 # Memory Management Notes:
 * Nice topic: https://medium.com/@shoheiyokoyama/understanding-memory-layout-4ef452c2e709
