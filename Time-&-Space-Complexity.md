@@ -49,3 +49,6 @@ function fxn($n) {
         echo $i;
 }
 ```
+
+* Cheatsheet:
+![](https://user-images.githubusercontent.com/16062302/61583321-833a6b80-ab2e-11e9-80e9-6e635fb9c9f6.png)
