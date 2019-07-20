@@ -361,7 +361,132 @@ Value of d : 11.7
 Value of d reference : 11.7
 ```
 
+# OOP In C & C++:
 
+## Is C really OOP:
+* Not really but we can literally encapsulate, polymorphism, play with inheritance, and even abstraction using it. It's definitely not OOP paradigm based but the concepts are supported there (Thanks pointers!) - The Clean Architecture book well mentioned this part.
+
+## C++ Class examples and notes:
+* In C++ we have two ways of defining a class:
+ 1. Inside class definition.
+ 2. Outside class definition.
+
+* Example:
+
+```
+#include <bits/stdc++.h> 
+using namespace std; 
+class Geeks 
+{ 
+    public: 
+    string geekname; 
+    int id; 
+      
+    // printname is not defined inside class defination 
+    void printname(); 
+      
+    // printid is defined inside class defination 
+    void printid() 
+    { 
+        cout << "Geek id is: " << id; 
+    } 
+}; 
+  
+// Definition of printname using scope resolution operator :: 
+void Geeks::printname() 
+{ 
+    cout << "Geekname is: " << geekname;  
+} 
+int main() { 
+      
+    Geeks obj1; 
+    obj1.geekname = "xyz"; 
+    obj1.id=15; 
+      
+    // call printname() 
+    obj1.printname(); 
+    cout << endl; 
+      
+    // call printid() 
+    obj1.printid(); 
+    return 0; 
+}
+```
+
+* Constructors in C++:
+ 1. Default.
+ 2. Parametrize.
+ 3. Copy constructor (For deep or shallow copying)
+
+* Destructor ~className(){...}
+
+## Template Example:
+
+* Templates are expanded at compiler time. This is like macros. The difference is, compiler does type checking before template expansion. The idea is simple, source code contains only function/class, but compiled code may contain multiple copies of same function/class.
+
+* C++ adds two new keywords to support templates: ‘template’ and ‘typename’. The second keyword can always be replaced by keyword ‘class’.
+
+* Functions Templates:
+
+```
+template <typename T> 
+T myMax(T x, T y) 
+{ 
+   return (x > y)? x: y; 
+} 
+  
+int main() 
+{ 
+  cout << myMax<int>(3, 7) << endl;  // Call myMax for int 
+  cout << myMax<double>(3.0, 7.0) << endl; // call myMax for double 
+  cout << myMax<char>('g', 'e') << endl;   // call myMax for char 
+  
+  return 0; 
+}
+```
+* Class Template Example:
+
+```
+template <typename T> 
+class Array { 
+private: 
+    T *ptr; 
+    int size; 
+public: 
+    Array(T arr[], int s); 
+    void print(); 
+}; 
+  
+template <typename T> 
+Array<T>::Array(T arr[], int s) { 
+    ptr = new T[s]; 
+    size = s; 
+    for(int i = 0; i < size; i++) 
+        ptr[i] = arr[i]; 
+} 
+  
+template <typename T> 
+void Array<T>::print() { 
+    for (int i = 0; i < size; i++) 
+        cout<<" "<<*(ptr + i); 
+    cout<<endl; 
+} 
+  
+int main() { 
+    int arr[5] = {1, 2, 3, 4, 5}; 
+    Array<int> a(arr, 5); 
+    a.print(); 
+    return 0; 
+} 
+```
+
+* Templates Notes:
+ 1. like normal parameters, we can pass more than one data types as arguments to templates.
+ 2. like normal parameters, we can specify default arguments to templates.
+ 3. Both function overloading and templates are examples of polymorphism feature of OOP. Function overloading is used when multiple functions do similar operations, templates are used when multiple functions do identical operations.
+ 4. Template specialization allows us to have different code for a particular data type.
+ 5. If there is a static member, Each instance of a template contains its own static variable.
+ 6. We can pass non-type arguments to templates.
 
 # Important links:
 * https://github.com/rby90/Project-Based-Tutorials-in-C
